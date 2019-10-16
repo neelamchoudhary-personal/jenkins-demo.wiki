@@ -75,6 +75,7 @@ Cleaning unused image
 
 docker image prune -a --force --filter "until=2017-01-04T00:00:00"
 docker image prune --filter="label=maintainer=john"
+The docker system prune command is a shortcut that prunes images, containers, and networks. In Docker 17.06.0 and earlier, volumes are also pruned. In Docker 17.06.1 and higher, you must specify the --volumes flag for docker system prune to prune volumes.
 
 Clean up unused image from the DTR
 -	rest api and then garbage collector
