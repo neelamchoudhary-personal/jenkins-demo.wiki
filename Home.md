@@ -79,6 +79,7 @@ docker image prune --filter="label=maintainer=john"
 Clean up unused image from the DTR
 -	rest api and then garbage collector
 -	delete the blog on file system
+- https://docs.docker.com/datacenter/dtr/2.3/guides/admin/configure/garbage-collection/
 eg : curl -vk -X DELETE https://my.docker.registry.com:5000/v2/mytestdockerrepo/manifests/sha256:66675d81b9bd5eafc105832b78abb91cab975bbcf028ca4bce4afe73f66914ee
 You should get a 202 Accepted for a successful invocation.
 Then run garbage collector
