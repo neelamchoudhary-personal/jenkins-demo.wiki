@@ -10,6 +10,7 @@ That is, docker run is equivalent to the API /containers/create then /containers
 
 source: https://docs.docker.com/engine/reference/commandline/run/#parent-command
 
+
 Docker service: Docker service will be the image for a microservice within the context of some larger application. Examples of services might include an HTTP server, a database, or any other type of executable program that you wish to run in a distributed environment.
 
 When you create a service, you specify which container image to use and which commands to execute inside running containers. You also define options for the service including:
@@ -20,6 +21,8 @@ CPU and memory limits and reservations
 a rolling update policy
 the number of replicas of the image to run in the swarm
 source: https://docs.docker.com/engine/swarm/how-swarm-mode-works/services/#services-tasks-and-containers
+### ENTRYPOINT vs CMD
+https://docs.docker.com/engine/reference/builder/#understand-how-cmd-and-entrypoint-interact
 
 ### difference between replicated servuce vs global service 
 here are two types of service deployments, replicated and global.
