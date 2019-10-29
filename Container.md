@@ -23,6 +23,7 @@ the number of replicas of the image to run in the swarm
 source: https://docs.docker.com/engine/swarm/how-swarm-mode-works/services/#services-tasks-and-containers
 ### ENTRYPOINT vs CMD
 https://docs.docker.com/engine/reference/builder/#understand-how-cmd-and-entrypoint-interact
+https://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/
 
 ### difference between replicated servuce vs global service 
 here are two types of service deployments, replicated and global.
